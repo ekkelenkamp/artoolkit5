@@ -49,7 +49,7 @@
 #--------------------------------------------------------------------------
 
 #Returns the current directory that contains this Android.mk file to custom make variable
-MY_LOCAL_PATH := $(call my-dir)
+MY_LOCAL_PATH := $(abspath $(call my-dir))
 #Set the reserved make path variable
 LOCAL_PATH := $(MY_LOCAL_PATH)
 

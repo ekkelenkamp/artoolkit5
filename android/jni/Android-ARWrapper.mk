@@ -36,7 +36,10 @@
 #
 #--------------------------------------------------------------------------
 
-MY_LOCAL_PATH := $(call my-dir)
+
+MY_LOCAL_PATH := $(abspath $(call my-dir))
+LOCAL_CPPFLAGS += -std=c++11
+LOCAL_CFLAGS += -fno-stack-protector
 
 NDK11_CHK2:=$(shell $(MY_LOCAL_PATH)/assert_ndk_version.sh r11)
 ifeq ($(NDK11_CHK2),false)

@@ -36,7 +36,8 @@
 #
 #--------------------------------------------------------------------------
 
-MY_LOCAL_PATH := $(call my-dir)
+MY_LOCAL_PATH := $(abspath $(call my-dir))
+LOCAL_CFLAGS += -fno-stack-protector
 
 # Enforce minimum NDK version.
 NDK11_CHK:=$(shell $(MY_LOCAL_PATH)/assert_ndk_version.sh r11)

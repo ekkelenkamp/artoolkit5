@@ -37,14 +37,14 @@
 #--------------------------------------------------------------------------
 # Build with $NDK/ndk-build NDK_APPLICATION_MK=Application-ARWrapper.mk
 #--------------------------------------------------------------------------
-APP_PROJECT_PATH := $(call my-dir)
+APP_PROJECT_PATH := $(abspath $(call my-dir))
 APP_BUILD_SCRIPT := $(APP_PROJECT_PATH)/Android-ARWrapper.mk
 APP_MODULES		:= ARWrapper
 #APP_OPTIM		:= release
 #APP_OPTIM		:= debug
 #APP_ABI			:= all
 #APP_ABI		:= armeabi armeabi-v7a x86 mips
-APP_ABI		:= armeabi-v7a x86 arm64-v8a x86_64
+APP_ABI		:= armeabi-v7a arm64-v8a
 APP_PLATFORM    := android-21
 APP_STL 		:= c++_shared
 APP_CPPFLAGS 	:= -frtti -fexceptions

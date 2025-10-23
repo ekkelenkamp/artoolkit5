@@ -42,8 +42,9 @@ APP_MODULES		:= ar aricp argsub_es argsub_es2 armulti eden kpm ar2 util arosg ar
 #APP_OPTIM		:= debug
 #APP_ABI			:= all
 #APP_ABI		:= armeabi armeabi-v7a x86 mips
-APP_ABI		:= armeabi-v7a x86 arm64-v8a x86_64
+APP_ABI		:= armeabi-v7a arm64-v8a
 APP_PLATFORM    := android-21
 APP_STL 		:= c++_shared
-APP_CPPFLAGS 	:= -frtti -fexceptions
+APP_CPPFLAGS 	:= -frtti -fexceptions -std=c++11
+
 NDK_TOOLCHAIN_VERSION := clang

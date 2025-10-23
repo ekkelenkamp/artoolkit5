@@ -48,7 +48,7 @@
 #
 #--------------------------------------------------------------------------
 
-MY_LOCAL_PATH := $(call my-dir)
+MY_LOCAL_PATH := $(abspath $(call my-dir))
 LOCAL_PATH := $(MY_LOCAL_PATH)
 
 # Pull ARToolKit into the build

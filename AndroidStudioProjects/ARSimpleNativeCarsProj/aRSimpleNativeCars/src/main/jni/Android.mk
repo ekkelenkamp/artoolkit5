@@ -47,7 +47,7 @@
 #  Author(s): Philip Lamb
 #
 #--------------------------------------------------------------------------
-MY_LOCAL_PATH := $(call my-dir)
+MY_LOCAL_PATH := $(abspath $(call my-dir))
 LOCAL_PATH := $(MY_LOCAL_PATH)
 
 # Pull ARWrapper and any other required libs into the build
