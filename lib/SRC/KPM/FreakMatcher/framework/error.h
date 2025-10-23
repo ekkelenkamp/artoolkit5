@@ -63,7 +63,22 @@
 #   define DEBUG_BLOCK(X)
 #endif
 
-#define isnan(x) ((x) != (x))
-#define isinf(x) (!isnan(x) && isnan(x - x))
+//#ifndef isnan
+//#define isnan(x) ((x) != (x))
+//#endif
+//
+//#ifndef isinf
+//#define isinf(x) (!isnan(x) && isnan(x - x))
+//#endif
+
+// --- Remove legacy macro definitions that break C++17 / Eigen ---
+#ifdef isinf
+#undef isinf
+#endif
+
+#ifdef isnan
+#undef isnan
+#endif
+
 #define ASSERT_NAN(x) ASSERT(!isnan(x), "NaN")
 #define ASSERT_INF(x) ASSERT(!isinf(x), "INF")

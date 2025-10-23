@@ -63,6 +63,10 @@
 //    Private types and defines.
 // ============================================================================
 
+#ifndef GL_BGRA
+#define GL_BGRA 0x80E1
+#endif
+
 //#define ARGL_DEBUG
 #if AR_ENABLE_MINIMIZE_MEMORY_FOOTPRINT
 #  define ARGL_SUPPORT_DEBUG_MODE 0
